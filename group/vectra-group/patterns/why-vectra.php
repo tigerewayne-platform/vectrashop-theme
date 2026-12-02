@@ -9,7 +9,7 @@ $vg_facts = array(
 	array( 'Partner status', 'HP Partner', 'Genuine stock with full local manufacturer warranty.' ),
 	array( 'Warehouses', 'Cape Town and Johannesburg', 'Stock counts shown per city on every quote.' ),
 	array( 'Registered in', 'South Africa and Zimbabwe', 'Company and VAT numbers on every invoice.' ),
-	array( 'B-BBEE', 'Level to confirm', 'Certificate downloadable here once confirmed.' ),
+	array( 'B-BBEE', 'Certificate on request', 'Level and expiry printed on every tender pack.' ),
 );
 ?>
 <!-- wp:group {"align":"full","anchor":"why","className":"vg-section vg-trust","backgroundColor":"tile","layout":{"type":"constrained","contentSize":"1280px"}} -->
