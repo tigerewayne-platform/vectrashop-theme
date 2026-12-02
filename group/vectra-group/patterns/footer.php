@@ -8,7 +8,7 @@
  */
 $vg_logo = esc_url( get_stylesheet_directory_uri() . '/assets/logo/vectra-group-inline-reverse.svg' );
 ?>
-<!-- wp:group {"tagName":"footer","className":"vectra-footer","backgroundColor":"graphite-frame","textColor":"frame-ink","fontSize":"small","layout":{"type":"constrained","contentSize":"1120px"}} -->
+<!-- wp:group {"tagName":"footer","className":"vectra-footer","backgroundColor":"graphite-frame","textColor":"frame-ink","fontSize":"small","layout":{"type":"constrained","contentSize":"1280px"}} -->
 <footer class="wp-block-group vectra-footer has-frame-ink-color has-graphite-frame-background-color has-text-color has-background has-small-font-size">
 <!-- wp:columns {"align":"wide"} -->
 <div class="wp-block-columns alignwide">

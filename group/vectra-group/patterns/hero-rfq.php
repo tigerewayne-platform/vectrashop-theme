@@ -5,14 +5,14 @@
  * Categories: vectra-group
  */
 ?>
-<!-- wp:group {"align":"full","anchor":"quote","className":"vg-hero","backgroundColor":"graphite-frame","textColor":"frame-ink","layout":{"type":"constrained","contentSize":"1120px"}} -->
+<!-- wp:group {"align":"full","anchor":"quote","className":"vg-hero","backgroundColor":"graphite-frame","textColor":"frame-ink","layout":{"type":"constrained","contentSize":"1280px"}} -->
 <div id="quote" class="wp-block-group alignfull vg-hero has-frame-ink-color has-graphite-frame-background-color has-text-color has-background">
 <!-- wp:columns {"verticalAlignment":"top","className":"vg-hero__cols"} -->
 <div class="wp-block-columns are-vertically-aligned-top vg-hero__cols">
 <!-- wp:column {"verticalAlignment":"top","width":"46%"} -->
 <div class="wp-block-column is-vertically-aligned-top" style="flex-basis:46%">
-<!-- wp:paragraph {"className":"vg-eyebrow-line"} -->
-<p class="vg-eyebrow-line">Harare · Sandton · Cape Town</p>
+<!-- wp:paragraph {"className":"vectra-eyebrow vg-hero__eyebrow"} -->
+<p class="vectra-eyebrow vg-hero__eyebrow">Business and government IT</p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"level":1,"fontSize":"hero"} -->
 <h1 class="wp-block-heading has-hero-font-size">IT procurement that holds its price.</h1>
@@ -36,7 +36,7 @@
 <!-- /wp:columns -->
 </div>
 <!-- /wp:group -->
-<!-- wp:group {"align":"full","className":"vg-partners","layout":{"type":"constrained","contentSize":"1120px"}} -->
+<!-- wp:group {"align":"full","className":"vg-partners","layout":{"type":"constrained","contentSize":"1280px"}} -->
 <div class="wp-block-group alignfull vg-partners">
 <!-- wp:paragraph -->
 <p><span class="vg-label">Authorised partner</span> <strong class="vg-pmark">HP</strong> <span class="vg-muted">Genuine stock with full local manufacturer warranty, from warehouses in Cape Town and Johannesburg.</span></p>

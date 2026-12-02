@@ -11,7 +11,7 @@ $vg_offices = array(
 	array( 'Zimbabwe', 'Harare', 'Zimbabwe accounts, quoted and invoiced by our Zimbabwe company.', 'Africa/Harare' ),
 );
 ?>
-<!-- wp:group {"align":"full","anchor":"offices","className":"vg-offices-band","backgroundColor":"graphite-frame","textColor":"frame-ink","layout":{"type":"constrained","contentSize":"1120px"}} -->
+<!-- wp:group {"align":"full","anchor":"offices","className":"vg-offices-band","backgroundColor":"graphite-frame","textColor":"frame-ink","layout":{"type":"constrained","contentSize":"1280px"}} -->
 <div id="offices" class="wp-block-group alignfull vg-offices-band has-frame-ink-color has-graphite-frame-background-color has-text-color has-background">
 <!-- wp:paragraph {"className":"vg-eyebrow"} -->
 <p class="vg-eyebrow">Our offices</p>

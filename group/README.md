@@ -12,13 +12,21 @@ There are two parts:
 ## Install on a fresh WordPress
 
 1. Install WooCommerce. In **WooCommerce > Settings > Tax**, enter prices excluding tax and set "Display prices in the shop" and "in cart and checkout" to **Excluding tax**.
-2. Upload the shop theme `vectra` (the parent), then upload `vectra-group` and activate **Vectra Group**.
+2. Upload the shop theme `vectra` (the parent, version 0.3.1 or later), then upload `vectra-group` and activate **Vectra Group**. The Group theme reuses the shop's header layout, Geist type, product rails and card styles, so both sites look like one family.
 3. Upload and activate the `vectra-b2b` plugin. Activation creates the pages **/quote/** and **/open-an-account/** and schedules the hourly job that expires quotes.
 4. Go to **Settings > Permalinks** and press Save once. This registers the My account tabs: Quotes, Saved kits, Assets and warranty.
 5. Go to **Settings > Reading** and set the homepage to "Your latest posts". The theme's front-page template takes over.
 6. Install the Vectra Sync plugin so the catalogue and the Cape Town and Johannesburg stock come from Syntech. The quote engine reads `_vectra_stock_cpt` and `_vectra_stock_jhb`.
 7. In **WooCommerce > Settings > Vectra B2B**, set the hold period, the email that receives new quotes, and, if you want PDF RFQs read by AI, a Claude API key. You can also put the key in `wp-config.php` as `define( 'VECTRA_B2B_ANTHROPIC_KEY', '...' );`.
 8. In **WooCommerce > Settings > Payments**, enable **30-day account**. Keep your EFT and card methods for customers who aren't on terms.
+
+## Homepage rails
+
+The homepage shows a category carousel and four product rails under the quote box. They use the shop theme's blocks and read straight from the catalogue, so they fill as the Syntech sync runs. A rail with fewer than 4 in-stock products hides itself.
+
+- Categories shown: `vectra_group_categories()` in `vectra-group/inc/home.php`. Only office categories are listed (no gaming or 3D printing).
+- Rails: edit them in **Appearance > Editor > Templates > Front page**. Each rail takes category slugs, such as `office-notebooks,office-desktops`.
+- Guests see "sign in" instead of a price on every card. Approved buyers see their price.
 
 ## Running it day to day
 

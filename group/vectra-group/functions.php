@@ -10,6 +10,8 @@
 
 defined( 'ABSPATH' ) || exit;
 
+require_once __DIR__ . '/inc/home.php';
+
 add_action( 'wp_enqueue_scripts', function () {
 	$path = get_stylesheet_directory() . '/assets/css/group.css';
 	wp_enqueue_style( 'vectra-group', get_stylesheet_directory_uri() . '/assets/css/group.css', array( 'vectra' ), wp_get_theme()->get( 'Version' ) . '.' . filemtime( $path ) );

@@ -12,8 +12,8 @@ $vg_facts = array(
 	array( 'B-BBEE', 'Level to confirm', 'Certificate downloadable here once confirmed.' ),
 );
 ?>
-<!-- wp:group {"anchor":"why","className":"vg-section","layout":{"type":"default"}} -->
-<div id="why" class="wp-block-group vg-section">
+<!-- wp:group {"align":"full","anchor":"why","className":"vg-section vg-trust","backgroundColor":"tile","layout":{"type":"constrained","contentSize":"1280px"}} -->
+<div id="why" class="wp-block-group alignfull vg-section vg-trust has-tile-background-color has-background">
 <!-- wp:paragraph {"className":"vg-label"} -->
 <p class="vg-label">Why Vectra</p>
 <!-- /wp:paragraph -->
